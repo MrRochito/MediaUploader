@@ -2,7 +2,8 @@
 
 This repository documents a **practice project** I created to prepare for Senior iOS Engineer roles (inspired by the Zillow role requirements).  
 The app simulates **real-world challenges with media ingestion, uploads, offline sync, and performance optimization**, built with Swift/SwiftUI.  
-
+<img width="415" height="534" alt="Screenshot 2025-09-04 at 1 28 00 a m" src="https://github.com/user-attachments/assets/f3e9f6c3-f28e-46c6-9e99-e779027b1401" />
+<img width="310" height="542" alt="Screenshot 2025-09-04 at 1 28 25 a m" src="https://github.com/user-attachments/assets/747afda6-8afb-4146-9019-41a6df969261" />
 ---
 
 ## 🎯 Objectives
